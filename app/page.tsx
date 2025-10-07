@@ -1,3 +1,5 @@
+import Link from "next/link";
+
 export default function Home() {
   return (
     <main className="min-h-screen p-6">
@@ -6,9 +8,9 @@ export default function Home() {
         Cualquiera puede ver esta página sin iniciar sesión.
       </p>
 
-      <a className="underline mt-4 inline-block" href="/v/demo">
+      <Link href="/v/demo" className="underline mt-4 inline-block">
         Ver video de ejemplo
-      </a>
+      </Link>
     </main>
   );
 }
